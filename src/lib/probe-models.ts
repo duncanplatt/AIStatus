@@ -27,7 +27,7 @@ export const PROBE_MODELS: Record<ProbeProvider, readonly ProbeModelEntry[]> = {
     { model: "claude-haiku-5-5", displayName: "Haiku 5.5", tier: "fast" },
   ],
   google: [
-    { model: "gemini-4-argon", displayName: "Gemini 4 Argon", tier: "flagship" },
+    { model: "gemini-4-carbon", displayName: "Gemini 4 Carbon", tier: "flagship" },
     { model: "gemini-4-neon", displayName: "Gemini 4 Neon", tier: "flagship" },
     { model: "gemini-4-hydrogen", displayName: "Gemini 4 Hydrogen", tier: "fast" },
   ],
