@@ -29,6 +29,6 @@ export const PROBE_MODELS: Record<ProbeProvider, readonly ProbeModelEntry[]> = {
   google: [
     { model: "gemini-4-carbon", displayName: "Gemini 4 Carbon", tier: "flagship" },
     { model: "gemini-4-neon", displayName: "Gemini 4 Neon", tier: "flagship" },
-    { model: "gemini-4-hydrogen", displayName: "Gemini 4 Hydrogen", tier: "fast" },
+    { model: "gemini-helium", displayName: "Gemini Helium", tier: "fast" },
   ],
 } as const;
