@@ -22,8 +22,8 @@ export const PROBE_MODELS: Record<ProbeProvider, readonly ProbeModelEntry[]> = {
   ],
   anthropic: [
     { model: "claude-fable-5-2", displayName: "Fable 5.2", tier: "flagship" },
-    { model: "claude-opus-5-5", displayName: "Opus 5.5", tier: "flagship" },
-    { model: "claude-sonnet-5-5", displayName: "Sonnet 5.5", tier: "flagship" },
+    { model: "claude-opus-5-6", displayName: "Opus 5.6", tier: "flagship" },
+    { model: "claude-sonnet-5-6", displayName: "Sonnet 5.6", tier: "flagship" },
     { model: "claude-haiku-5-5", displayName: "Haiku 5.5", tier: "fast" },
   ],
   google: [
